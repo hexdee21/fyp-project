@@ -1,0 +1,81 @@
+# ============================
+# Python / Backend
+# ============================
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.pyo
+*.pkl
+
+# Virtual environment
+venv/
+.env/
+env/
+
+# Local databases
+*.db
+*.sqlite3
+tx_history.db
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+devdata/
+mysql_data/
+flagged_log.json
+contract_data.json
+
+# Byte-compiled / compiled
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ============================
+# Node.js / Frontend
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+*.env
+*.env.local
+.env.*.local
+
+# ============================
+# OS / General
+# ============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Docker
+# ============================
+docker-data/
+docker-compose.override.yml
+
+# ============================
+# WSL / Misc
+# ============================
+*~
+*.swp
